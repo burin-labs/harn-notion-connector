@@ -22,7 +22,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
       - name: Install pinned Harn
-        uses: burin-labs/harn/.github/actions/setup-harn@19164fb16d645733cb8fe809bddf06fc367cc3bd
+        uses: burin-labs/harn/.github/actions/setup-harn@707b9e4e678e255fa8dccee83f991a48bdde1470
       - name: Check outbound and inbound credential controls
         run: python3 tests/readiness_matrix.py
 
