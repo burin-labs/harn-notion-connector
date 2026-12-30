@@ -29,7 +29,7 @@ fleet-managed and which are yours to edit.
 
 - Keep provider transport and payload normalization in this package. Reusable
   orchestration belongs in Harn, product approvals and persistence belong in
-  Burin, and hosted tenancy belongs in Harn Cloud.
+  Burin, and tenancy belongs in the host that runs the connector.
 - Do not edit inside the `<!-- BEGIN HARN SHARED AGENT CONTRACT -->` markers
   in `AGENTS.md`, and do not hand-edit `.github/workflows/ci.yml` or
   `.github/dependabot.yml`. Change those at their owning repository instead.

@@ -141,12 +141,12 @@ Operational limits:
   `auth_scope_failure` metadata with a recovery hint so hosts can render a
   Connect/Fix path without parsing provider-specific error strings.
 - `secrets.api_token`, `verification_token`, and `signing_secret` may be
-  literal values or Harn secret IDs. Secret IDs with slash or dotted Harn Cloud
+  literal values or Harn secret IDs. Secret IDs with slash or dotted
   names are resolved with `secret_get` before use.
 
-Harn Cloud managed ingress:
+Managed ingress, for a host that receives webhooks on behalf of several tenants:
 
-- Configure the package with `HARN_CLOUD_CONNECTORS_CONFIG` and map
+- Configure the package through `HARN_CLOUD_CONNECTORS_CONFIG` and map
   `verification_token` (or `signing_secret`) to the tenant secret that stores
   the Notion webhook verification token.
 - Managed ingress passes those mappings through `raw.metadata.secret_ids`; the
@@ -320,7 +320,8 @@ harn install --refetch notion-sdk-harn --locked
 ```
 
 Never track `branch = "main"` here — every release of the SDK should
-correspond to an entry in `burin-labs/harn-cloud/package-index/`, and only
+correspond to an entry in the public
+[package index](https://github.com/burin-labs/harn-packages), and only
 tagged pins reproduce across the team and CI.
 
 ## License
